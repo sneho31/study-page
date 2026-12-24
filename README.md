@@ -41,6 +41,20 @@ Attach your notes, or give their path, and ask:
 
 **It gets you to the exam.** Exam questions with marks, mixed practice, reviews planned from your exam date, and a cram sheet for the last evening.
 
+## The research behind it
+
+| What studies found | What the guide does |
+|---|---|
+| Testing yourself and spreading out practice were the two most effective of ten common techniques. Summarising was among the least effective. ([Donoghue & Hattie, 2021](https://doi.org/10.3389/feduc.2021.581216)) | It asks something on almost every step and brings questions back on later days, instead of giving you a summary. |
+| The best gap before a review depends on how far away the test is: about 20 to 40% of the wait for a test in a week, and 5 to 10% for a test in a year. ([Cepeda et al., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x)) | Enter your exam date, and the first review comes after about a quarter of the time left, but never later than 14 days. |
+| Guessing before you learn helps, but mostly for the exact thing you were asked. ([St. Hilaire et al., 2023](https://doi.org/10.3758/s13423-023-02353-8)) | A lesson opens with a guess about its main idea, never about a side detail. |
+| Feedback that explains (effect size 0.49) beats showing the right answer (0.32) or only saying right or wrong (0.05). ([Van der Kleij et al., 2015](https://doi.org/10.3102/0034654314564881)) | Every wrong option has its own reason, written for the slip behind it. |
+| Mixing similar topics helps you tell them apart (0.42 overall, 0.34 for maths). ([Brunmair & Richter, 2019](https://doi.org/10.1037/bul0000209)) | The practice page mixes questions from all lessons. |
+| Solved examples help in maths (0.48). ([Barbieri et al., 2023](https://doi.org/10.1007/s10648-023-09745-1)) | You finish a half-solved question before you do one alone. |
+| Interesting extras that don't teach make people learn less. ([Sundararajan & Adesope, 2020](https://doi.org/10.1007/s10648-020-09522-4)) | No mascots, icons or decoration. Every picture shows the thing being taught. |
+
+**What this doesn't prove.** These studies tested the techniques, not this skill. Many of them measured facts, not deep understanding. Mixing topics didn't clearly help with plain reading texts. And in the maths studies, correct examples alone worked better than adding wrong ones, so our "find the mistake" step is a choice we'd like to test.
+
 ## Tried on a real course
 
 Ten guides were made from the slides of one university AI course: 38 lessons in all. Of the 165 ideas in those slides, 65 needed work: 36 were thin, 11 missing, 11 suspect and 7 muddled. All 302 number answers were worked out a second time.

@@ -1,0 +1,24 @@
+name: A guide taught something wrong or badly
+description: A wrong fact, a confusing explanation, or a mistake in the notes that it missed
+labels: [teaching]
+body:
+  - type: input
+    id: subject
+    attributes:
+      label: Subject and topic
+      placeholder: Biology, cell division
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What did the guide say?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is right or clearer, and how do you know?
+      description: A book, a link or a calculation helps.
+    validations:
+      required: true

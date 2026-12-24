@@ -1,0 +1,10 @@
+name: Idea
+description: A new exercise, picture, sample or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what would it help a student do?
+    validations:
+      required: true
