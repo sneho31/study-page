@@ -1,0 +1,13 @@
+{
+  "ideas": [
+    {"idea": "Why one search should look at both numbers", "slides": [13, 14], "label": "thin", "why": "Said in one line, with no example of what goes wrong", "at": ["astar-1", "astar-2"], "source": "Berkeley CS 188, lecture 3"},
+    {"idea": "f(n) = g(n) + h(n)", "slides": [15], "label": "clear", "at": ["astar-3", "astar-4", "astar-5", "astar.next", "astar.sum", "astar.special"]},
+    {"idea": "Running A* tree search by hand", "slides": [16], "label": "thin", "why": "A graph, and no worked table", "at": ["astar-6", "astar-7", "astar-8", "astar.paper"], "source": "Past mid-terms; every table is worked out by kit/search.js and was compared with a separate program"},
+    {"idea": "When A* stops", "slides": [17], "label": "clear", "at": ["astar-4", "astar.stop"]},
+    {"idea": "When the answer is optimal", "slides": [18], "label": "suspect", "why": "The slide says estimates must be less than actual costs", "at": ["astar-9", "astar.toobig", "astar.constant"], "proof": "At the goal both are 0, so “less than” can never hold. CS 188 writes heuristic cost ≤ actual cost"}
+  ],
+  "lessons": [
+    {"id": "astar", "size": "big", "knows": "Uniform-cost and greedy search", "problem": "One search is quick and wrong, the other is right and slow, on the same map", "idea": "Open the place with the smallest total of what you’ve paid and what you guess is left.", "mistake": "Building a total from the last total, so an old guess stays inside it", "exam": "f(n) = g(n) + h(n), fringe, expand, admissible", "picture": "The graph, with the list of open plans under it", "does": "Works out totals, picks what to open next, decides when to stop"}
+  ],
+  "skipped": {}
+}

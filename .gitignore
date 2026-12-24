@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# written by the check
+page.html
+passed.json
+shots/
+
+# guides made while testing: course material may not be yours to share
+/*-guide/
+/work/

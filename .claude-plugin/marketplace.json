@@ -1,0 +1,12 @@
+{
+  "name": "study-page",
+  "description": "The study-page skill: lecture notes in, an interactive study guide out.",
+  "owner": { "name": "sneho31" },
+  "plugins": [
+    {
+      "name": "study-page",
+      "source": ".",
+      "description": "Turns lecture notes, slides, PDFs and past papers into an interactive study guide."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "study-page",
+  "version": "0.1.0",
+  "description": "Turns lecture notes, slides, PDFs and past papers into an interactive study guide that re-teaches the material, with practice questions, planned reviews and a cram sheet.",
+  "author": { "name": "sneho31", "url": "https://github.com/sneho31" },
+  "homepage": "https://github.com/sneho31/study-page",
+  "repository": "https://github.com/sneho31/study-page",
+  "license": "MIT",
+  "keywords": ["study", "education", "exam", "notes", "quiz"]
+}

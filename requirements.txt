@@ -1,0 +1,4 @@
+pillow
+playwright
+pypdf
+python-pptx
