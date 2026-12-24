@@ -53,7 +53,7 @@ Attach your notes, or give their path, and ask:
 | Solved examples help in maths (0.48). ([Barbieri et al., 2023](https://doi.org/10.1007/s10648-023-09745-1)) | You finish a half-solved question before you do one alone. |
 | Interesting extras that don't teach make people learn less. ([Sundararajan & Adesope, 2020](https://doi.org/10.1007/s10648-020-09522-4)) | No mascots, icons or decoration. Every picture shows the thing being taught. |
 
-**What this doesn't prove.** These studies tested the techniques, not this skill. Many of them measured facts, not deep understanding. Mixing topics didn't clearly help with plain reading texts. And in the maths studies, correct examples alone worked better than adding wrong ones, so our "find the mistake" step is a choice we'd like to test. [Why the guides are built this way](docs/why.md) goes through each choice, and what we aren't sure about.
+**What this doesn't prove.** These studies tested the techniques, not this skill. Many of them measured facts, not deep understanding. Mixing topics didn't clearly help with plain reading texts. And wrong examples, like the ones in our "find the mistake" step, helped only a little across 42 papers ([Alemdag et al., 2025](https://doi.org/10.3102/00346543251390901)). [Why the guides are built this way](docs/why.md) goes through each choice, and what we aren't sure about.
 
 ## Tried on a real course
 
